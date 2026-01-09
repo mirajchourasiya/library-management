@@ -1,0 +1,9 @@
+name=["miraj","harsh"]
+name.append("pushkar")
+print(name)
+name.insert(1,"nikhil")
+print(name)
+#name.remove("miraj")
+#print(name)
+name.pop(1)
+print(name)

@@ -1,0 +1,6 @@
+a=float(input("enter first value:"))
+b=float(input("enter second value:"))
+print(a,"+",b,"=",a+b)
+print(a,"-",b,"=",a-b)
+print(a,"*",b,"=",a*b)
+print(a,"/",b,"=",a/b)
